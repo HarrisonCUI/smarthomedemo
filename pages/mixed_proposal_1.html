@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartHome - A SmartHome That Understands You</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <link rel="stylesheet" href="../assets/css/proposal_1.css">
+</head>
+
+<body>
+    <div class="navbar-spacer"></div>
+    <nav id="navbar">
+        <div class="container" style="width: 100%; display: flex; justify-content: space-between; align-items: center;">
+            <div class="logo">
+                <img src="../assets/images/smarthome_logo.png" alt="SmartHome"
+                    style="height: 48px; width: auto; display: block;">
+                <span style="margin-left: 12px; color: var(--text);">SmartHome</span>
+            </div>
+            <div class="nav-links">
+                <a href="#connectivity">Connectivity</a>
+                <a href="#sustainability">Sustainability</a>
+                <a href="#intelligence">Intelligence</a>
+                <a href="#ecosystem">Ecosystem</a>
+                <a href="../index.html">All Styles</a>
+            </div>
+            <!-- Mobile Menu Toggle (hidden for now, simplified) -->
+        </div>
+    </nav>
+
+    <div class="container">
+        <section class="hero" id="hero">
+            <div class="hero-banner">
+                <div class="hero-content-inner">
+                    <h1>A SmartHome That<br>Understands You.</h1>
+                    <p>SmartHome unifies your entire living space into a proactive, AI-driven partner. Peace of mind in
+                        your hand.</p>
+                    <div class="cta-group">
+                        <a href="https://apps.apple.com/de/app/smarthome-msmarthome/id1254346490" class="store-btn"
+                            target="_blank">
+                            <div class="store-btn-icon"><img
+                                    src="https://upload.wikimedia.org/wikipedia/commons/3/31/Apple_logo_white.svg"
+                                    style="width: 24px; height: 24px;" alt=""></div>
+                            <span class="store-btn-text">
+                                <span class="store-btn-small">Download on the</span>
+                                <span class="store-btn-large">App Store</span>
+                            </span>
+                        </a>
+                        <a href="https://play.google.com/store/apps/details?id=com.midea.ai.overseas" class="store-btn"
+                            target="_blank">
+                            <div class="store-btn-icon"><img
+                                    src="https://upload.wikimedia.org/wikipedia/commons/d/d0/Google_Play_Arrow_logo.svg"
+                                    style="width: 24px; height: 24px;" alt=""></div>
+                            <span class="store-btn-text">
+                                <span class="store-btn-small">GET IT ON</span>
+                                <span class="store-btn-large">Google Play</span>
+                            </span>
+                        </a>
+                        <div class="qr-container">
+                            <img src="../assets/images/smarthome_qr.jpg" alt="Download QR" class="qr-code-img"
+                                style="height: 52px; width: 52px; object-fit: contain;">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="quick-nav-grid">
+                <a href="#connectivity" class="quick-nav-item">
+                    <div class="quick-nav-icon"><img src="../assets/images/icon_minimal_overview.svg" alt="Overview">
+                    </div>
+                    <span class="quick-nav-label">Overview</span>
+                </a>
+                <a href="#intelligence" class="quick-nav-item">
+                    <div class="quick-nav-icon"><img src="../assets/images/icon_minimal_ai.svg" alt="AI"></div>
+                    <span class="quick-nav-label">AI</span>
+                </a>
+                <a href="#sustainability" class="quick-nav-item">
+                    <div class="quick-nav-icon"><img src="../assets/images/icon_minimal_energy.svg" alt="Energy"></div>
+                    <span class="quick-nav-label">Energy</span>
+                </a>
+                <a href="#ecosystem" class="quick-nav-item">
+                    <div class="quick-nav-icon"><img src="../assets/images/icon_minimal_ecosystem.svg" alt="Ecosystem">
+                    </div>
+                    <span class="quick-nav-label">Ecosystem</span>
+                </a>
+            </div>
+        </section>
+    </div>
+
+    <!-- Video Section -->
+    <div class="video-section">
+        <div class="video-container">
+            <video width="100%" height="100%" autoplay loop muted playsinline style="object-fit: cover;">
+                <source src="../assets/SmartHome_AI_ECOMaster.mp4" type="video/mp4">
+            </video>
+            <div class="video-overlay-text">
+                <h2>Experience the Future of Living</h2>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Features: Connectivity & Control -->
+    <section id="connectivity">
+        <div class="container">
+            <div class="section-header">
+                <h2>Connectivity & Control</h2>
+                <p>Peace of mind in your hand. Beyond simple remote control, it anticipates your needs and synchronizes
+                    your environment.</p>
+            </div>
+            <!-- Feature Grid -->
+            <div class="feature-grid">
+                <!-- Card 1 -->
+                <div class="feature-item">
+                    <div class="feature-visual-box">
+                        <img src="../assets/images/mockup_home_insight.png" alt="Home Insight" class="feature-img">
+                    </div>
+                    <div class="feature-text">
+                        <h3>Home Insight</h3>
+                        <p>Streamline your life with a bird's eye view summary of your home.</p>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="feature-item">
+                    <div class="feature-visual-box">
+                        <img src="../assets/images/mockup_home_routine.png" alt="Home Routine" class="feature-img">
+                    </div>
+                    <div class="feature-text">
+                        <h3>Home Routine</h3>
+                        <p>Create new routines easily with devices you already have at home.</p>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="feature-item">
+                    <div class="feature-visual-box">
+                        <img src="../assets/images/mockup_device_control.png" alt="Device Control" class="feature-img">
+                    </div>
+                    <div class="feature-text">
+                        <h3>Device Control</h3>
+                        <p>Turn your phone into a personal remote, for all your favorite devices.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI Intelligence -->
+    <section id="intelligence" style="background: #FAFAFA;">
+        <div class="container">
+            <div class="split-feature-section">
+                <div class="split-feature-visual">
+                    <img src="../assets/images/feature_ai_assistant_wide_clean.png" alt="AI Assistant in Living Room">
+                </div>
+                <div class="split-feature-content">
+                    <h2>AI Assistant</h2>
+                    <p class="intro">Experience the next generation of home control with a proactive, intelligent
+                        assistant.</p>
+
+                    <ul class="feature-numbered-list">
+                        <li class="feature-numbered-item">
+                            <span class="feature-number">01</span>
+                            <div>
+                                <div class="feature-title">Multimodal Q&A</div>
+                                <span class="feature-desc">Interact via voice, text, or gestures naturally.</span>
+                            </div>
+                        </li>
+                        <li class="feature-numbered-item">
+                            <span class="feature-number">02</span>
+                            <div>
+                                <div class="feature-title">AI Recommendations</div>
+                                <span class="feature-desc">Receive proactive suggestions for your daily routine.</span>
+                            </div>
+                        </li>
+                        <li class="feature-numbered-item">
+                            <span class="feature-number">03</span>
+                            <div>
+                                <div class="feature-title">One-Click AI Control</div>
+                                <span class="feature-desc">Execute complex multi-device actions instantly.</span>
+                            </div>
+                        </li>
+                        <li class="feature-numbered-item">
+                            <span class="feature-number">04</span>
+                            <div>
+                                <div class="feature-title">Smart Diagnosis</div>
+                                <span class="feature-desc">Real-time health monitoring for all your devices.</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sustainability -->
+    <section id="sustainability">
+        <div class="container">
+            <div class="split-feature-section reverse">
+                <div class="split-feature-visual">
+                    <img src="../assets/images/feature_ai_energy_wide_clean.png" alt="Energy Saving Kitchen">
+                </div>
+                <div class="split-feature-content">
+                    <h2>AI ECOMASTER</h2>
+                    <p class="intro">Save more energy with intelligent optimization and detailed insights.</p>
+
+                    <ul class="feature-numbered-list">
+                        <li class="feature-numbered-item">
+                            <span class="feature-number">01</span>
+                            <div>
+                                <div class="feature-title">Energy Dashboard</div>
+                                <span class="feature-desc">Visualize your home's energy consumption in real-time.</span>
+                            </div>
+                        </li>
+                        <li class="feature-numbered-item">
+                            <span class="feature-number">02</span>
+                            <div>
+                                <div class="feature-title">AI Scheduling</div>
+                                <span class="feature-desc">Automatically run appliances during off-peak hours.</span>
+                            </div>
+                        </li>
+                        <li class="feature-numbered-item">
+                            <span class="feature-number">03</span>
+                            <div>
+                                <div class="feature-title">Saving Suggestions</div>
+                                <span class="feature-desc">Get actionable tips to reduce your carbon footprint.</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ecosystem -->
+    <section id="ecosystem" style="background: white;">
+        <div class="container">
+            <div class="section-header">
+                <h2>Works with everything</h2>
+                <p>Connect thousands of devices from hundreds of brands. Your home, your choice.</p>
+            </div>
+
+            <div class="ecosystem-logo-grid">
+                <div class="eco-logo-item">
+                    <img src="../assets/images/logo_matter_style.svg" alt="Matter">
+                    <span>Matter Support</span>
+                </div>
+                <div class="eco-logo-item">
+                    <img src="../assets/images/logo_hub_style.svg" alt="Hub">
+                    <span>Smart Hub</span>
+                </div>
+                <div class="eco-logo-item">
+                    <img src="../assets/images/logo_geo_style.svg" alt="Zigbee">
+                    <span>Zigbee/Z-Wave</span>
+                </div>
+            </div>
+
+            <!-- Honor Section Header Restored -->
+            <div class="section-header" style="margin-top: 100px;">
+                <h2>Award Winning Innovation</h2>
+                <p>Recognized globally for design and technology excellence.</p>
+            </div>
+
+            <div class="honor-grid">
+                <div class="honor-item">
+                    <img src="../assets/images/award_trophy.svg" alt="CES Innovation">
+                    <h4>Best of Innovation</h4>
+                    <p>CES 2024</p>
+                </div>
+                <div class="honor-item">
+                    <img src="../assets/images/award_star.svg" alt="Energy Star">
+                    <h4>Energy Star Partner</h4>
+                    <p>Sustained Excellence</p>
+                </div>
+                <div class="honor-item">
+                    <img src="../assets/images/award_medal.svg" alt="Design Award">
+                    <h4>Design Excellence</h4>
+                    <p>iF Design Award</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-cta">
+            <div class="container">
+                <h2 style="font-size: 48px; font-weight: 700; margin-bottom: 24px;">Start Your Smart Life Today</h2>
+                <p
+                    style="color: #999;font-size: 20px; margin-bottom: 48px; max-width: 600px; margin-left: auto; margin-right: auto;">
+                    Join millions of users transforming their homes with intelligent automation and seamless control.
+                </p>
+                <div class="cta-group" style="justify-content: center; display: flex; gap: 16px;">
+                    <a href="https://apps.apple.com/de/app/smarthome-msmarthome/id1254346490" class="store-btn"
+                        target="_blank">
+                        <div class="store-btn-icon"><img
+                                src="https://upload.wikimedia.org/wikipedia/commons/3/31/Apple_logo_white.svg"
+                                style="width: 24px; height: 24px;" alt=""></div>
+                        <span class="store-btn-text">
+                            <span class="store-btn-small">Download on the</span>
+                            <span class="store-btn-large">App Store</span>
+                        </span>
+                    </a>
+                    <a href="https://play.google.com/store/apps/details?id=com.midea.ai.overseas" class="store-btn"
+                        target="_blank">
+                        <div class="store-btn-icon"><img
+                                src="https://upload.wikimedia.org/wikipedia/commons/d/d0/Google_Play_Arrow_logo.svg"
+                                style="width: 24px; height: 24px;" alt=""></div>
+                        <span class="store-btn-text">
+                            <span class="store-btn-small">GET IT ON</span>
+                            <span class="store-btn-large">Google Play</span>
+                        </span>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col brand-col">
+                    <img src="../assets/images/smarthome_logo.png" alt="SmartHome" class="logo-footer"
+                        style="height: 32px; margin-bottom: 24px;">
+                    <p style="color: #888; line-height: 1.6; font-size: 14px; max-width: 260px;">
+                        Building the future of connected living spaces. Smart, secure, and sustainable for everyone.
+                    </p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Product</h4>
+                    <ul>
+                        <li><a href="#">Features</a></li>
+                        <li><a href="#">Works with Everything</a></li>
+                        <li><a href="#">Security</a></li>
+                        <li><a href="#">Mobile App</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Sustainability</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Community</a></li>
+                        <li><a href="#">Developer API</a></li>
+                        <li><a href="#">Status</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="copyright">&copy; 2024 SmartHome Inc. All rights reserved.</div>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Cookies</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../assets/js/proposal_1.js"></script>
+</body>
+
+</html>

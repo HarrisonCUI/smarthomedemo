@@ -1,0 +1,6 @@
+<svg width="100" height="100" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Star -->
+    <path d="M50 15L57 40H83L62 55L69 80L50 65L31 80L38 55L17 40H43L50 15Z" stroke="#1428A0" stroke-width="3" stroke-linejoin="round"/>
+    <!-- Center circle -->
+    <circle cx="50" cy="50" r="8" stroke="#1428A0" stroke-width="2"/>
+</svg>

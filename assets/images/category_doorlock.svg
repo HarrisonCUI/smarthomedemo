@@ -1,0 +1,10 @@
+<svg width="100" height="100" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- House shape -->
+    <path d="M30 50L50 30L70 50" stroke="#1428A0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M35 50V70H65V50" stroke="#1428A0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Lock circle in center -->
+    <circle cx="50" cy="58" r="8" stroke="#1428A0" stroke-width="2"/>
+    <!-- Keyhole -->
+    <circle cx="50" cy="56" r="2" fill="#1428A0"/>
+    <path d="M50 58V62" stroke="#1428A0" stroke-width="2" stroke-linecap="round"/>
+</svg>

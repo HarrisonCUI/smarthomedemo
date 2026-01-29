@@ -1,0 +1,10 @@
+<svg width="100" height="100" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Pin/plug icon -->
+    <path d="M45 35V25M55 35V25" stroke="#1428A0" stroke-width="2.5" stroke-linecap="round"/>
+    <!-- Plug body -->
+    <rect x="38" y="35" width="24" height="30" rx="4" stroke="#1428A0" stroke-width="2.5"/>
+    <!-- Energy symbol inside -->
+    <path d="M54 45L48 52H52L46 60" stroke="#1428A0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Cable -->
+    <path d="M50 65V75" stroke="#1428A0" stroke-width="2.5" stroke-linecap="round"/>
+</svg>
